@@ -1,0 +1,6 @@
+links: 
+Arthemtic Progression: 
+https://www.geeksforgeeks.org/maths/what-is-arithmetic-progression/
+
+
+

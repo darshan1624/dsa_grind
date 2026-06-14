@@ -1,0 +1,146 @@
+Time complexity: 
+Its the number of operations taken to excute code. 
+Number of operations increases as the size of input increases.
+represented with O() called Big O
+
+
+Rules for finding time complexity:
+- We always consider worst case scenario.
+- avoid constants (as input size increases, constants have less significance)
+- avoid lower values (as input size increases, lower values have less significance)
+
+e.g.:1 
+n = 10               # will execute once
+for i in range(n):   # will excute n time 
+	print('Raj') # will also excute n times 
+
+number of operations => (n * 2) + 1 
+time complexity = O(n)
+
+e.g.:2
+for i in range(n):
+	for j in range(n):
+		print('nested')
+		.. 
+
+i = 0 -- j=0,1 ..n  
+i = 1 -- j=0,1 ..n 
+ .. 
+i = n -- j=0,1 ..n 
+
+this is n times printing n 
+n*n = n**2 
+time complexity O(n**2)
+
+e.g.:3
+for i in range(n):
+	for j in range(i+1):
+		print('nested')
+		.. 
+
+i=0 -- j=0 
+i=1 -- j=0,1 
+i=2 -- j=0,1,2
+.. 
+i=n -- j=0,1,2,3,4,..,n 
+
+
+# Hint: this is ap series 
+this is n/2*(2*a + (n-1)d) ==> n/2*(2+n-1) ==> n*(n+1)/2
+time complexity O(n**2)
+
+
+
+Space complexity: 
+It is how much memory space consumed to execute the code. 
+input space: space taken by inputs 
+auxiliary space: additional space taken to solve problem 
+e.g.: c = a + b,
+a,b are input space
+c is auxiliary space 
+ 
+
+
+Inbuilt fucntions time complexity:
+seq.sort() - internally it implements tim sort. which has 
+        time complexity - O(nlogn) 
+sum(seq) - it iterates and sum every element 
+        time complexity - O(n)
+seq.append() - Since element is added in last the time complexity is O(1) 
+                But python lists are like dyanmic arrays, when array size gets full, 
+                it allocates bigger array and copy previous array into new array this takes O(n)
+                Since, this doesnt happen for evry operation, the time complexity is called amortized.
+        time complexity - amortized O(n)          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dtypes:
+primitive dtypes: int, float, string, boolean
+non-primitive dtypes: 
+	linear : list, tuple  user_defined: stack, queue, ll
+	Non linear: set, dict  user_defined: trees, graph
+
+Lists: 
+Ordered/ Indexed, duplicates are allowed, mutable 
+nested list, indexing
+unpacking of list, slicing, mutable 
+concat, .append, .extend, .insert(1,10), .clear(), del a[1]
+.index(), .count(), .remove(), .pop()
+max(), min()
+
+
+Tuple:
+Ordered/ Indexed, duplicates are allowed, immutable 
+nested tuple, indexing
+unpacking of tuple, slicing, immutable 
+min(), max(), sorted(), sum()
+There is no append, extend, del, clear, remove(), pop(), .sort(), .reverse()
+.index(), .count(), concatenation is possible 
+all(), any()
+
+Dict:
+UnOrdered but Indexed, duplicates are not allowed, mutable 
+nested dict, indexing
+mutable 
+.get(), .update({1:10}), del, .clear(), .pop()
+.items(), .keys(), .values()
+
+
+Set:
+UnOrdered/ not indexed, duplicates are not allowed, immutable 
+nested set, .add(), .discard()
+concatenation is not possible 
+.union, .intersection(), .differnce()
+a|b, a &b, a-b 
+
+
+String:
+Ordered, immutable
+Indexing, slicing
+concatenation allowed
+del
+find(), count, sorted - will create list with sepreate elments
+.upper(), .lower(), len()
+.split('-'), '-'.join(seq), .isdigit(), .replace('a','k')
+in operator 
+
+
+
+
+
+
+
+
